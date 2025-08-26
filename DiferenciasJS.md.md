@@ -6,6 +6,8 @@ Otra diferencia clave es que JavaScript es **interpretado y de tipado dinámico*
 
 Además, JavaScript ha evolucionado más allá del navegador gracias a tecnologías como **Node.js**, que permiten ejecutar JavaScript en servidores. Esto lo convierte en un lenguaje de propósito general, utilizado tanto en el frontend (interfaz de usuario) como en el backend (servidor). Esta característica lo diferencia de otros lenguajes que suelen estar más especializados en un ámbito concreto.
 
+En el ejemplo se ve como el código imprime un mensaje en la consola del navegador. Esto demuestra la inmediatez y sencillez de JavaScript: no se necesita compilar, simplemente escribir el código y ejecutarlo directamente en el navegador.
+
 ## Ejemplo
 ```javascript
 console.log("Hola desde JavaScript en tu navegador!");
