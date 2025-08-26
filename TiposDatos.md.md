@@ -1,8 +1,4 @@
 
----
-
-### `TiposDatos.md`
-```markdown
 # ¿Cuáles son algunos tipos de datos JS?
 
 En JavaScript, los tipos de datos son esenciales porque definen cómo se almacena y manipula la información en un programa. Entre los tipos **primitivos** más usados encontramos los números (`Number`), las cadenas de texto (`String`) y los valores booleanos (`Boolean`). También existen `undefined` (cuando una variable no tiene valor) y `null` (cuando se define que no hay un valor asignado). Estos tipos son los bloques más básicos del lenguaje.
